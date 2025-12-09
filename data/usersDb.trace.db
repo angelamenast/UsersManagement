@@ -1,0 +1,510 @@
+2025-11-24 19:17:42.233254-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HT_PERSON" ya existe
+Table "HT_PERSON" already exists; SQL statement:
+create global temporary table HT_person(id bigint not null, primary key (id)) TRANSACTIONAL [42101-232]
+2025-11-24 19:17:42.237258-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PERSON" ya existe
+Table "HTE_PERSON" already exists; SQL statement:
+create global temporary table HTE_person(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), office varchar(255), phone_number varchar(255), student_code varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:17:42.238258-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PROFESSOR" ya existe
+Table "HTE_PROFESSOR" already exists; SQL statement:
+create global temporary table HTE_professor(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), office varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:17:42.238258-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_APP_USER" ya existe
+Table "HTE_APP_USER" already exists; SQL statement:
+create global temporary table HTE_app_user(rn_ integer not null, id bigint, email varchar(255), password varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:17:42.239260-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_COORDINATOR" ya existe
+Table "HTE_COORDINATOR" already exists; SQL statement:
+create global temporary table HTE_coordinator(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:17:42.239260-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_STUDENT" ya existe
+Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), student_code varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:17:42.239260-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_ROLE" ya existe
+Table "HTE_ROLE" already exists; SQL statement:
+create global temporary table HTE_role(rn_ integer not null, id bigint, role_type enum ('Coordinador','Estudiante','JefeDeDepartamento','Jurado','Profesor'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:17:42.240260-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_HEAD_OF_DEPARTMENT" ya existe
+Table "HTE_HEAD_OF_DEPARTMENT" already exists; SQL statement:
+create global temporary table HTE_head_of_department(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:18:49.756908-05:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HT_PERSON" ya existe
+Table "HT_PERSON" already exists; SQL statement:
+create global temporary table HT_person(id bigint not null, primary key (id)) TRANSACTIONAL [42101-232]
+2025-11-24 19:18:49.757910-05:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PERSON" ya existe
+Table "HTE_PERSON" already exists; SQL statement:
+create global temporary table HTE_person(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), office varchar(255), phone_number varchar(255), student_code varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:18:49.757910-05:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PROFESSOR" ya existe
+Table "HTE_PROFESSOR" already exists; SQL statement:
+create global temporary table HTE_professor(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), office varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:18:49.758911-05:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_APP_USER" ya existe
+Table "HTE_APP_USER" already exists; SQL statement:
+create global temporary table HTE_app_user(rn_ integer not null, id bigint, email varchar(255), password varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:18:49.758911-05:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_COORDINATOR" ya existe
+Table "HTE_COORDINATOR" already exists; SQL statement:
+create global temporary table HTE_coordinator(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:18:49.759912-05:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_STUDENT" ya existe
+Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), student_code varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:18:49.759912-05:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_ROLE" ya existe
+Table "HTE_ROLE" already exists; SQL statement:
+create global temporary table HTE_role(rn_ integer not null, id bigint, role_type enum ('Coordinador','Estudiante','JefeDeDepartamento','Jurado','Profesor'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:18:49.759912-05:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_HEAD_OF_DEPARTMENT" ya existe
+Table "HTE_HEAD_OF_DEPARTMENT" already exists; SQL statement:
+create global temporary table HTE_head_of_department(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:32:36.874424-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HT_PERSON" ya existe
+Table "HT_PERSON" already exists; SQL statement:
+create global temporary table HT_person(id bigint not null, primary key (id)) TRANSACTIONAL [42101-232]
+2025-11-24 19:32:36.882431-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PERSON" ya existe
+Table "HTE_PERSON" already exists; SQL statement:
+create global temporary table HTE_person(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), office varchar(255), phone_number varchar(255), student_code varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:32:36.883432-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PROFESSOR" ya existe
+Table "HTE_PROFESSOR" already exists; SQL statement:
+create global temporary table HTE_professor(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), office varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:32:36.883432-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_APP_USER" ya existe
+Table "HTE_APP_USER" already exists; SQL statement:
+create global temporary table HTE_app_user(rn_ integer not null, id bigint, email varchar(255), password varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:32:36.884433-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_COORDINATOR" ya existe
+Table "HTE_COORDINATOR" already exists; SQL statement:
+create global temporary table HTE_coordinator(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:32:36.884433-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_STUDENT" ya existe
+Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), student_code varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:32:36.885435-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_ROLE" ya existe
+Table "HTE_ROLE" already exists; SQL statement:
+create global temporary table HTE_role(rn_ integer not null, id bigint, role_type enum ('Coordinador','Estudiante','JefeDeDepartamento','Jurado','Profesor'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:32:36.885435-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_HEAD_OF_DEPARTMENT" ya existe
+Table "HTE_HEAD_OF_DEPARTMENT" already exists; SQL statement:
+create global temporary table HTE_head_of_department(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:43:08.393262-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HT_PERSON" ya existe
+Table "HT_PERSON" already exists; SQL statement:
+create global temporary table HT_person(id bigint not null, primary key (id)) TRANSACTIONAL [42101-232]
+2025-11-24 19:43:08.400269-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PERSON" ya existe
+Table "HTE_PERSON" already exists; SQL statement:
+create global temporary table HTE_person(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), office varchar(255), phone_number varchar(255), student_code varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:43:08.401270-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PROFESSOR" ya existe
+Table "HTE_PROFESSOR" already exists; SQL statement:
+create global temporary table HTE_professor(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), office varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:43:08.401270-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_APP_USER" ya existe
+Table "HTE_APP_USER" already exists; SQL statement:
+create global temporary table HTE_app_user(rn_ integer not null, id bigint, email varchar(255), password varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:43:08.402271-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_COORDINATOR" ya existe
+Table "HTE_COORDINATOR" already exists; SQL statement:
+create global temporary table HTE_coordinator(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:43:08.402271-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_STUDENT" ya existe
+Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), student_code varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:43:08.403271-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_ROLE" ya existe
+Table "HTE_ROLE" already exists; SQL statement:
+create global temporary table HTE_role(rn_ integer not null, id bigint, role_type enum ('Coordinador','Estudiante','JefeDeDepartamento','Jurado','Profesor'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:43:08.403271-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_HEAD_OF_DEPARTMENT" ya existe
+Table "HTE_HEAD_OF_DEPARTMENT" already exists; SQL statement:
+create global temporary table HTE_head_of_department(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:49:55.201610-05:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HT_PERSON" ya existe
+Table "HT_PERSON" already exists; SQL statement:
+create global temporary table HT_person(id bigint not null, primary key (id)) TRANSACTIONAL [42101-232]
+2025-11-24 19:49:55.202612-05:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PERSON" ya existe
+Table "HTE_PERSON" already exists; SQL statement:
+create global temporary table HTE_person(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), office varchar(255), phone_number varchar(255), student_code varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:49:55.202612-05:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PROFESSOR" ya existe
+Table "HTE_PROFESSOR" already exists; SQL statement:
+create global temporary table HTE_professor(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), office varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:49:55.203613-05:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_APP_USER" ya existe
+Table "HTE_APP_USER" already exists; SQL statement:
+create global temporary table HTE_app_user(rn_ integer not null, id bigint, email varchar(255), password varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:49:55.203613-05:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_COORDINATOR" ya existe
+Table "HTE_COORDINATOR" already exists; SQL statement:
+create global temporary table HTE_coordinator(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:49:55.204614-05:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_STUDENT" ya existe
+Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), student_code varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:49:55.205616-05:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_ROLE" ya existe
+Table "HTE_ROLE" already exists; SQL statement:
+create global temporary table HTE_role(rn_ integer not null, id bigint, role_type enum ('Coordinador','Estudiante','JefeDeDepartamento','Jurado','Profesor'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:49:55.205616-05:00 jdbc[23]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_HEAD_OF_DEPARTMENT" ya existe
+Table "HTE_HEAD_OF_DEPARTMENT" already exists; SQL statement:
+create global temporary table HTE_head_of_department(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:49:57.559076-05:00 jdbc[29]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HT_PERSON" ya existe
+Table "HT_PERSON" already exists; SQL statement:
+create global temporary table HT_person(id bigint not null, primary key (id)) TRANSACTIONAL [42101-232]
+2025-11-24 19:49:57.560077-05:00 jdbc[29]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PERSON" ya existe
+Table "HTE_PERSON" already exists; SQL statement:
+create global temporary table HTE_person(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), office varchar(255), phone_number varchar(255), student_code varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:49:57.561078-05:00 jdbc[29]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PROFESSOR" ya existe
+Table "HTE_PROFESSOR" already exists; SQL statement:
+create global temporary table HTE_professor(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), office varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:49:57.561078-05:00 jdbc[29]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_APP_USER" ya existe
+Table "HTE_APP_USER" already exists; SQL statement:
+create global temporary table HTE_app_user(rn_ integer not null, id bigint, email varchar(255), password varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:49:57.562079-05:00 jdbc[29]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_COORDINATOR" ya existe
+Table "HTE_COORDINATOR" already exists; SQL statement:
+create global temporary table HTE_coordinator(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:49:57.563080-05:00 jdbc[29]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_STUDENT" ya existe
+Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), student_code varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:49:57.563080-05:00 jdbc[29]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_ROLE" ya existe
+Table "HTE_ROLE" already exists; SQL statement:
+create global temporary table HTE_role(rn_ integer not null, id bigint, role_type enum ('Coordinador','Estudiante','JefeDeDepartamento','Jurado','Profesor'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 19:49:57.564081-05:00 jdbc[29]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_HEAD_OF_DEPARTMENT" ya existe
+Table "HTE_HEAD_OF_DEPARTMENT" already exists; SQL statement:
+create global temporary table HTE_head_of_department(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:13:29.366890-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HT_PERSON" ya existe
+Table "HT_PERSON" already exists; SQL statement:
+create global temporary table HT_person(id bigint not null, primary key (id)) TRANSACTIONAL [42101-232]
+2025-11-24 20:13:29.375898-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PERSON" ya existe
+Table "HTE_PERSON" already exists; SQL statement:
+create global temporary table HTE_person(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), office varchar(255), phone_number varchar(255), student_code varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:13:29.376899-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PROFESSOR" ya existe
+Table "HTE_PROFESSOR" already exists; SQL statement:
+create global temporary table HTE_professor(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), office varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:13:29.376899-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_APP_USER" ya existe
+Table "HTE_APP_USER" already exists; SQL statement:
+create global temporary table HTE_app_user(rn_ integer not null, id bigint, email varchar(255), password varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:13:29.377899-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_COORDINATOR" ya existe
+Table "HTE_COORDINATOR" already exists; SQL statement:
+create global temporary table HTE_coordinator(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:13:29.377899-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_STUDENT" ya existe
+Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), student_code varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:13:29.378900-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_ROLE" ya existe
+Table "HTE_ROLE" already exists; SQL statement:
+create global temporary table HTE_role(rn_ integer not null, id bigint, role_type enum ('Coordinador','Estudiante','JefeDeDepartamento','Jurado','Profesor'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:13:29.378900-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_HEAD_OF_DEPARTMENT" ya existe
+Table "HTE_HEAD_OF_DEPARTMENT" already exists; SQL statement:
+create global temporary table HTE_head_of_department(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:19:21.586683-05:00 jdbc[26]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HT_PERSON" ya existe
+Table "HT_PERSON" already exists; SQL statement:
+create global temporary table HT_person(id bigint not null, primary key (id)) TRANSACTIONAL [42101-232]
+2025-11-24 20:19:21.587684-05:00 jdbc[26]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PERSON" ya existe
+Table "HTE_PERSON" already exists; SQL statement:
+create global temporary table HTE_person(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), office varchar(255), phone_number varchar(255), student_code varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:19:21.588685-05:00 jdbc[26]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PROFESSOR" ya existe
+Table "HTE_PROFESSOR" already exists; SQL statement:
+create global temporary table HTE_professor(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), office varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:19:21.588685-05:00 jdbc[26]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_APP_USER" ya existe
+Table "HTE_APP_USER" already exists; SQL statement:
+create global temporary table HTE_app_user(rn_ integer not null, id bigint, email varchar(255), password varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:19:21.589686-05:00 jdbc[26]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_COORDINATOR" ya existe
+Table "HTE_COORDINATOR" already exists; SQL statement:
+create global temporary table HTE_coordinator(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:19:21.590687-05:00 jdbc[26]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_STUDENT" ya existe
+Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), student_code varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:19:21.591688-05:00 jdbc[26]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_ROLE" ya existe
+Table "HTE_ROLE" already exists; SQL statement:
+create global temporary table HTE_role(rn_ integer not null, id bigint, role_type enum ('Coordinador','Estudiante','JefeDeDepartamento','Jurado','Profesor'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:19:21.591688-05:00 jdbc[26]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_HEAD_OF_DEPARTMENT" ya existe
+Table "HTE_HEAD_OF_DEPARTMENT" already exists; SQL statement:
+create global temporary table HTE_head_of_department(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:20:02.042441-05:00 jdbc[36]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HT_PERSON" ya existe
+Table "HT_PERSON" already exists; SQL statement:
+create global temporary table HT_person(id bigint not null, primary key (id)) TRANSACTIONAL [42101-232]
+2025-11-24 20:20:02.043442-05:00 jdbc[36]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PERSON" ya existe
+Table "HTE_PERSON" already exists; SQL statement:
+create global temporary table HTE_person(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), office varchar(255), phone_number varchar(255), student_code varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:20:02.043442-05:00 jdbc[36]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PROFESSOR" ya existe
+Table "HTE_PROFESSOR" already exists; SQL statement:
+create global temporary table HTE_professor(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), office varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:20:02.044443-05:00 jdbc[36]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_APP_USER" ya existe
+Table "HTE_APP_USER" already exists; SQL statement:
+create global temporary table HTE_app_user(rn_ integer not null, id bigint, email varchar(255), password varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:20:02.044443-05:00 jdbc[36]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_COORDINATOR" ya existe
+Table "HTE_COORDINATOR" already exists; SQL statement:
+create global temporary table HTE_coordinator(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:20:02.045444-05:00 jdbc[36]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_STUDENT" ya existe
+Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), student_code varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:20:02.046445-05:00 jdbc[36]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_ROLE" ya existe
+Table "HTE_ROLE" already exists; SQL statement:
+create global temporary table HTE_role(rn_ integer not null, id bigint, role_type enum ('Coordinador','Estudiante','JefeDeDepartamento','Jurado','Profesor'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:20:02.046445-05:00 jdbc[36]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_HEAD_OF_DEPARTMENT" ya existe
+Table "HTE_HEAD_OF_DEPARTMENT" already exists; SQL statement:
+create global temporary table HTE_head_of_department(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:23:40.581020-05:00 jdbc[42]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HT_PERSON" ya existe
+Table "HT_PERSON" already exists; SQL statement:
+create global temporary table HT_person(id bigint not null, primary key (id)) TRANSACTIONAL [42101-232]
+2025-11-24 20:23:40.583022-05:00 jdbc[42]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PERSON" ya existe
+Table "HTE_PERSON" already exists; SQL statement:
+create global temporary table HTE_person(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), office varchar(255), phone_number varchar(255), student_code varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:23:40.584023-05:00 jdbc[42]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PROFESSOR" ya existe
+Table "HTE_PROFESSOR" already exists; SQL statement:
+create global temporary table HTE_professor(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), office varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:23:40.584023-05:00 jdbc[42]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_APP_USER" ya existe
+Table "HTE_APP_USER" already exists; SQL statement:
+create global temporary table HTE_app_user(rn_ integer not null, id bigint, email varchar(255), password varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:23:40.585024-05:00 jdbc[42]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_COORDINATOR" ya existe
+Table "HTE_COORDINATOR" already exists; SQL statement:
+create global temporary table HTE_coordinator(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:23:40.585024-05:00 jdbc[42]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_STUDENT" ya existe
+Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), student_code varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:23:40.586025-05:00 jdbc[42]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_ROLE" ya existe
+Table "HTE_ROLE" already exists; SQL statement:
+create global temporary table HTE_role(rn_ integer not null, id bigint, role_type enum ('Coordinador','Estudiante','JefeDeDepartamento','Jurado','Profesor'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:23:40.586025-05:00 jdbc[42]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_HEAD_OF_DEPARTMENT" ya existe
+Table "HTE_HEAD_OF_DEPARTMENT" already exists; SQL statement:
+create global temporary table HTE_head_of_department(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:23:43.240670-05:00 jdbc[52]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HT_PERSON" ya existe
+Table "HT_PERSON" already exists; SQL statement:
+create global temporary table HT_person(id bigint not null, primary key (id)) TRANSACTIONAL [42101-232]
+2025-11-24 20:23:43.241670-05:00 jdbc[52]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PERSON" ya existe
+Table "HTE_PERSON" already exists; SQL statement:
+create global temporary table HTE_person(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), office varchar(255), phone_number varchar(255), student_code varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:23:43.242671-05:00 jdbc[52]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PROFESSOR" ya existe
+Table "HTE_PROFESSOR" already exists; SQL statement:
+create global temporary table HTE_professor(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), office varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:23:43.242671-05:00 jdbc[52]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_APP_USER" ya existe
+Table "HTE_APP_USER" already exists; SQL statement:
+create global temporary table HTE_app_user(rn_ integer not null, id bigint, email varchar(255), password varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:23:43.243672-05:00 jdbc[52]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_COORDINATOR" ya existe
+Table "HTE_COORDINATOR" already exists; SQL statement:
+create global temporary table HTE_coordinator(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:23:43.243672-05:00 jdbc[52]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_STUDENT" ya existe
+Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), student_code varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:23:43.244674-05:00 jdbc[52]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_ROLE" ya existe
+Table "HTE_ROLE" already exists; SQL statement:
+create global temporary table HTE_role(rn_ integer not null, id bigint, role_type enum ('Coordinador','Estudiante','JefeDeDepartamento','Jurado','Profesor'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:23:43.244674-05:00 jdbc[52]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_HEAD_OF_DEPARTMENT" ya existe
+Table "HTE_HEAD_OF_DEPARTMENT" already exists; SQL statement:
+create global temporary table HTE_head_of_department(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:24:47.806391-05:00 jdbc[57]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HT_PERSON" ya existe
+Table "HT_PERSON" already exists; SQL statement:
+create global temporary table HT_person(id bigint not null, primary key (id)) TRANSACTIONAL [42101-232]
+2025-11-24 20:24:47.807392-05:00 jdbc[57]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PERSON" ya existe
+Table "HTE_PERSON" already exists; SQL statement:
+create global temporary table HTE_person(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), office varchar(255), phone_number varchar(255), student_code varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:24:47.807392-05:00 jdbc[57]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PROFESSOR" ya existe
+Table "HTE_PROFESSOR" already exists; SQL statement:
+create global temporary table HTE_professor(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), office varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:24:47.808393-05:00 jdbc[57]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_APP_USER" ya existe
+Table "HTE_APP_USER" already exists; SQL statement:
+create global temporary table HTE_app_user(rn_ integer not null, id bigint, email varchar(255), password varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:24:47.808393-05:00 jdbc[57]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_COORDINATOR" ya existe
+Table "HTE_COORDINATOR" already exists; SQL statement:
+create global temporary table HTE_coordinator(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:24:47.809394-05:00 jdbc[57]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_STUDENT" ya existe
+Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), student_code varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:24:47.809394-05:00 jdbc[57]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_ROLE" ya existe
+Table "HTE_ROLE" already exists; SQL statement:
+create global temporary table HTE_role(rn_ integer not null, id bigint, role_type enum ('Coordinador','Estudiante','JefeDeDepartamento','Jurado','Profesor'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:24:47.810395-05:00 jdbc[57]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_HEAD_OF_DEPARTMENT" ya existe
+Table "HTE_HEAD_OF_DEPARTMENT" already exists; SQL statement:
+create global temporary table HTE_head_of_department(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:24:50.437180-05:00 jdbc[63]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HT_PERSON" ya existe
+Table "HT_PERSON" already exists; SQL statement:
+create global temporary table HT_person(id bigint not null, primary key (id)) TRANSACTIONAL [42101-232]
+2025-11-24 20:24:50.438182-05:00 jdbc[63]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PERSON" ya existe
+Table "HTE_PERSON" already exists; SQL statement:
+create global temporary table HTE_person(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), office varchar(255), phone_number varchar(255), student_code varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:24:50.439182-05:00 jdbc[63]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PROFESSOR" ya existe
+Table "HTE_PROFESSOR" already exists; SQL statement:
+create global temporary table HTE_professor(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), office varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:24:50.440183-05:00 jdbc[63]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_APP_USER" ya existe
+Table "HTE_APP_USER" already exists; SQL statement:
+create global temporary table HTE_app_user(rn_ integer not null, id bigint, email varchar(255), password varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:24:50.440183-05:00 jdbc[63]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_COORDINATOR" ya existe
+Table "HTE_COORDINATOR" already exists; SQL statement:
+create global temporary table HTE_coordinator(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:24:50.441184-05:00 jdbc[63]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_STUDENT" ya existe
+Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), student_code varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:24:50.442185-05:00 jdbc[63]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_ROLE" ya existe
+Table "HTE_ROLE" already exists; SQL statement:
+create global temporary table HTE_role(rn_ integer not null, id bigint, role_type enum ('Coordinador','Estudiante','JefeDeDepartamento','Jurado','Profesor'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:24:50.442185-05:00 jdbc[63]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_HEAD_OF_DEPARTMENT" ya existe
+Table "HTE_HEAD_OF_DEPARTMENT" already exists; SQL statement:
+create global temporary table HTE_head_of_department(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:26:52.667955-05:00 jdbc[70]: null
+org.h2.message.DbException: La conexión no fue cerrada por la aplicación y esta siendo limpiada (garbage collected)
+The connection was not closed by the application and is garbage collected [90018-232]
+	at org.h2.message.DbException.get(DbException.java:223)
+	at org.h2.message.DbException.get(DbException.java:199)
+	at org.h2.message.DbException.get(DbException.java:188)
+	at org.h2.jdbc.JdbcConnection.closeOld(JdbcConnection.java:217)
+	at org.h2.jdbc.JdbcConnection.<init>(JdbcConnection.java:134)
+	at org.h2.Driver.connect(Driver.java:59)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:137)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:360)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:202)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:461)
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:550)
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:98)
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111)
+	at org.hibernate.engine.jdbc.connections.internal.DatasourceConnectionProviderImpl.getConnection(DatasourceConnectionProviderImpl.java:126)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:467)
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:61)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:320)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:129)
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:81)
+	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:130)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:263)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:238)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:215)
+	at org.hibernate.boot.model.relational.Database.<init>(Database.java:45)
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:226)
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:194)
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:171)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1442)
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1513)
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:66)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:390)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:419)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:400)
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:366)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1859)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1808)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:347)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:970)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350)
+	at com.unicauca.UsersManagement.UsersManagementApplication.main(UsersManagementApplication.java:10)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:50)
+Caused by: org.h2.jdbc.JdbcSQLNonTransientConnectionException: La conexión no fue cerrada por la aplicación y esta siendo limpiada (garbage collected)
+The connection was not closed by the application and is garbage collected [90018-232]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:690)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	... 54 more
+2025-11-24 20:26:52.795070-05:00 jdbc[70]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HT_PERSON" ya existe
+Table "HT_PERSON" already exists; SQL statement:
+create global temporary table HT_person(id bigint not null, primary key (id)) TRANSACTIONAL [42101-232]
+2025-11-24 20:26:52.796071-05:00 jdbc[70]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PERSON" ya existe
+Table "HTE_PERSON" already exists; SQL statement:
+create global temporary table HTE_person(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), office varchar(255), phone_number varchar(255), student_code varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:26:52.797072-05:00 jdbc[70]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_PROFESSOR" ya existe
+Table "HTE_PROFESSOR" already exists; SQL statement:
+create global temporary table HTE_professor(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), office varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:26:52.800075-05:00 jdbc[70]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_APP_USER" ya existe
+Table "HTE_APP_USER" already exists; SQL statement:
+create global temporary table HTE_app_user(rn_ integer not null, id bigint, email varchar(255), password varchar(255), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:26:52.802076-05:00 jdbc[70]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_COORDINATOR" ya existe
+Table "HTE_COORDINATOR" already exists; SQL statement:
+create global temporary table HTE_coordinator(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), nombredelperro varchar(255), phone_number varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:26:52.804079-05:00 jdbc[70]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_STUDENT" ya existe
+Table "HTE_STUDENT" already exists; SQL statement:
+create global temporary table HTE_student(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), student_code varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:26:52.805080-05:00 jdbc[70]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_ROLE" ya existe
+Table "HTE_ROLE" already exists; SQL statement:
+create global temporary table HTE_role(rn_ integer not null, id bigint, role_type enum ('Coordinador','Estudiante','JefeDeDepartamento','Jurado','Profesor'), primary key (rn_)) TRANSACTIONAL [42101-232]
+2025-11-24 20:26:52.806080-05:00 jdbc[70]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "HTE_HEAD_OF_DEPARTMENT" ya existe
+Table "HTE_HEAD_OF_DEPARTMENT" already exists; SQL statement:
+create global temporary table HTE_head_of_department(rn_ integer not null, app_user_id bigint, id bigint, last_name varchar(255), name varchar(255), phone_number varchar(255), suputamadre varchar(255), program enum ('Ingenieria_Automatica_Industrial','Ingenieria_De_Sistemas','Ingenieria_Electronica','Tecnologia_en_Telematica'), primary key (rn_)) TRANSACTIONAL [42101-232]
